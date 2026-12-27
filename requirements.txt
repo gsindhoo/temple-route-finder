@@ -1,7 +1,8 @@
-streamlit>=1.32.0
-requests>=2.31.0
-folium>=0.15.1
-streamlit-folium>=0.18.0
-shapely>=2.0.2
-geopy>=2.4.1
-openrouteservice>=2.3.3
+streamlit
+requests
+folium
+streamlit-folium
+shapely
+geopy
+pyproj
+openrouteservice
